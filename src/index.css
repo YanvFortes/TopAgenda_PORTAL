@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AGENDAMENTO */
+
+.fc .fc-scrollgrid,
+.fc .fc-scrollgrid-section {
+  border-radius: 16px !important;
+  border: solid 1px #9CA3AF !important;
+}
+
+.fc .fc-scrollgrid-section-sticky th {
+  border-radius: 16px !important;
+}
+
+.fc-theme-standard th,
+.fc-scrollgrid-section .fc-scrollgrid-section-header {
+  background: #18181b !important;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  padding: .5em 0;
+  border: none;
+}
+
+.fc-toolbar {
+  margin-bottom: 20px;
+}
+
+.fc-toolbar-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.fc-button {
+  background: #374151 !important;
+  border: none !important;
+  border-radius: 8px !important;
+}
+
+.fc-button-active {
+  background: #C89B3C !important;
+}
+
+.fc-theme-standard td {
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+.fc-timegrid-slot {
+  height: 55px;
+}
+
+.fc-timegrid-slot-label {
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: #9CA3AF;
+}
+
+.fc-timegrid-axis {
+  font-size: 13px;
+  font-weight: 600;
+  color: #9CA3AF;
+}
+
+.fc-timegrid-event {
+  border-radius: 10px;
+  border: none;
+  padding: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.fc-timegrid-col:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.fc-timegrid-slot-minor {
+  border-top: 1px dashed rgba(255, 255, 255, 0.08);
+}
+
+.fc-timegrid-now-indicator-line {
+  border-color: #ef4444;
+}
+
+.fc-timegrid-now-indicator-arrow {
+  border-top-color: #ef4444;
+}
+
+.fc .fc-timegrid-slot {
+  height: 60px;
+}
+
+.fc-timegrid-event {
+  border-radius: 12px;
+  padding: 4px;
+  font-size: 0.85rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.fc-col-header-cell {
+  padding: 12px 0;
+  font-weight: 600;
+}
+
+.fc-toolbar-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.fc-toolbar-chunk {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fc-button {
+  background: #374151 !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 6px 12px !important;
+}
+
+.fc-button:hover {
+  background: #4b5563 !important;
+}
+
+.fc-button-active {
+  background: #C89B3C !important;
+}
+
+.fc .fc-button-group {
+  display: flex !important;
+  gap: .75em;
+}
+
+.fc .fc-timegrid-slot {
+  height: 60px;
+}
+
+.fc-timegrid-event {
+  border-radius: 12px;
+  padding: 4px;
+  font-size: 0.85rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.fc-col-header-cell {
+  padding: 12px 0;
+  font-weight: 600;
+}
+
+.fc-toolbar-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.forced-0 {
+  margin-top: 0 !important;
+}
+
+
+/*GRÁFICOS*/
+
+.recharts-tooltip-item-name,
+.recharts-tooltip-item-separator,
+.recharts-tooltip-item-value,
+.recharts-tooltip-item-unit {
+  color: #4b5563 !important;
+}
+
+.dark .recharts-tooltip-item-name,
+.dark .recharts-tooltip-item-separator,
+.dark .recharts-tooltip-item-value,
+.dark .recharts-tooltip-item-unit {
+  color: #E4E4E7 !important;
+}
+
+@media(max-width: 1024px) {
+
+  .fc .fc-toolbar {
+    flex-direction: column !important;
+    gap: 1em
+  }
+}
